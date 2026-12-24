@@ -1,0 +1,13 @@
+# Never commit private candidate evidence or application artifacts.
+resume-context-index.md
+resume-career-evidence.md
+resume-voice-and-preferences.md
+private-context/
+private/
+applications/
+*.docx
+*.pdf
+.env
+.env.*
+__pycache__/
+*.pyc

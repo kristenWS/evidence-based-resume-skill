@@ -1,0 +1,14 @@
+interface:
+  display_name: Tailor Resume
+  short_description: Evidence-based resumes and cover letters
+  default_prompt: Use $tailor-resume to assess this job and create a truthful, tailored
+    resume and cover letter.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
